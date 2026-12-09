@@ -1,0 +1,2 @@
+model,test_global_r,test_drug_r,test_tcga_cv_bacc,test_tcga_mmd2,clinical_patient_auc,clinical_tcga_drug_ctr_auc
+DANN_Retrained_Internal_ZScore_Seed42,0.8877888917922974,0.538954496383667,0.854870795385614,0.018244888371176632,0.5843596059113301,0.5437192118226601

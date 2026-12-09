@@ -1,0 +1,6 @@
+Şekil 1: In vitro test performansı ve hedef yolaklara göre ilaç-içi korelasyon dağılımı (5 seed).
+Şekil 2: Ham TPM, Source-Only ve DANN latent uzaylarının PCA projeksiyonu (5-seed CV BACC ve MMD² ile).
+Şekil 3: Cisplatin altında DANN ve Source-Only modelleri için filtreli Top-20 gen gradyanları (SLFN11 vurgulu).
+Şekil 4: SLFN11 ifadesi ile LN_IC50 korelasyonları ve model gradyanlarının pozitif/negatif yolak kontrolü.
+Şekil 5: TCGA-LUAD hasta düzeyi klinik dış doğrulama ROC eğrileri (N=85 hasta; birincil ve alternatif Docetaxel ID).
+Şekil 6: 5-seed validasyon öğrenme eğrileri ve alan kaybı ağırlığı (α) duyarlılığı.

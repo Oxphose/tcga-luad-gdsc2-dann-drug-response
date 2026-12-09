@@ -1,0 +1,25 @@
+﻿Metrik,Değer
+Ortak protein kodlayan gen sayısı (Adım 1),19360
+Modelde kullanılan ifade filtreli gen (Adım 2),13007
+In vitro global r: DANN (5 seed),0.8836 ± 0.0015
+In vitro global r: Source-Only (5 seed),0.8879 ± 0.0012
+In vitro global r: Drug-mean baseline,0.8368
+In vitro drug-wise r: DANN (5 seed),0.5194 ± 0.0042
+In vitro drug-wise r: Source-Only (5 seed),0.5366 ± 0.0048
+In vitro RMSE: DANN / Source-Only / Baseline,1.3473 / 1.3164 / 1.5574
+Domain CV balanced accuracy: Ham,0.9921
+Domain CV balanced accuracy: Source-Only (5 seed),0.9927 ± 0.0029
+Domain CV balanced accuracy: DANN (5 seed),1.0000 ± 0.0000
+Domain MMD^2: Ham / Source-Only / DANN,0.4162 / 0.2651 / 0.6770
+PCA açıklanan varyans (Ham / Source / DANN),"(42.2%, 6.5%) / (28.7%, 11.9%) / (40.2%, 35.9%)"
+Klinik: n_patients / n_cases (Birincil),85 / 124
+Hasta AUC (Birincil ID): DANN konsensüs [CI],0.6429 [0.5172 - 0.7556]
+Hasta AUC (Birincil ID): Source-Only konsensüs [CI],0.6533 [0.5159 - 0.7618]
+Delta AUC (Birincil ID) [CI],-0.0105 [-0.0933 - 0.0817]
+TCGA İlaç-İçi Merkezli Hasta AUC (DANN / Source),0.5326 / 0.5819
+İlaç-içi ortalama klinik AUC (DANN / Source),0.5102 / 0.4928
+Alternatif Docetaxel ID DANN / Source AUC,0.4680 / 0.5289
+Strict AUC (Birincil DANN / Source),0.6593 / 0.6445
+SLFN11 filtreli rank (DANN / Source / Bazal),1 / 1 / 1
+Gradyan kararlılığı Spearman (DANN / Source),0.9068 / 0.8895
+Top-100 örtüşme (DANN / Source),%74.7 / %69.5
