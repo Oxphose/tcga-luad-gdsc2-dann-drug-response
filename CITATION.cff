@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Predicting Drug Resistance in TCGA-LUAD Patients Using a GDSC2-Trained Domain Adversarial Neural Network Model"
+message: "If you use this experimental pipeline or its derived benchmark results, please cite this repository and the associated M.Sc. thesis."
+type: software
+authors:
+  - family-names: "Yıldız"
+    given-names: "Kemal"
+    affiliation: "Gaziantep University, Institute of Health Sciences, Department of Bioinformatics and Computational Biology"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+keywords:
+  - "TCGA-LUAD"
+  - "GDSC2"
+  - "Domain Adversarial Neural Network"
+  - "DANN"
+  - "Drug Response Prediction"
+  - "Cross-Domain Generalization"
+  - "Bioinformatics"
+notes: "M.Sc. Thesis Advisors: Assoc. Prof. Hatice Gamze Soğukömeroğulları and Assist. Prof. İlkay Sibel Kervancı (Gaziantep University, 2026)."
